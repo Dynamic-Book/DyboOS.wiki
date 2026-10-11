@@ -21,3 +21,4 @@ standard tool to construct a linux distribution, mais pas fiable et compliqué, 
 
 ### Buildroot
 * Simplest solution
+* https://bootlin.com/docs/
