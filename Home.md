@@ -3,7 +3,9 @@ Welcome to the DyboOS wiki!
 ## Unorganized notes
 
 * A scrollable-tiling Wayland compositor https://github.com/niri-wm/niri
+
 * Yocto, standard tool to construct a linux distribution, mais pas fiable et compliqué, pas maintenable dans le temps
+
 * Debian embarqué (Arnaud Ferraris)
 * debos outil pour créer son propre système
 * Mobian pour ARM/RISCV, fork limité à quelques paquets modifiés
@@ -11,3 +13,5 @@ Welcome to the DyboOS wiki!
   * schéma de partitionnement A/B
   * déploiement distant
   * framework applicatif
+
+* buildroot 
